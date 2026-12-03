@@ -624,8 +624,6 @@ input, select, textarea { font: inherit; }
   text-transform: uppercase;
 }
 .deepdive-note { font-size: 0.85rem; color: var(--text-faint); margin-bottom: 18px; max-width: 720px; }
-.deepdive-note-sub { margin-top: 16px; margin-bottom: 0; }
-.deepdive-note-sub strong { color: var(--text-dim); font-weight: 600; }
 .aircraft-tags {
   display: flex;
   flex-wrap: wrap;
